@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "997715150283",
+    "project_id": "authhh-dbfb2",
+    "storage_bucket": "authhh-dbfb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:997715150283:android:328f6f8511a966d8b6624e",
+        "android_client_info": {
+          "package_name": "com.example.authh_task2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD47f5_44dXweOZaLBv8QMUkckf-WPNUFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
